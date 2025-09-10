@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="D:\01_work\web_chromum_browser\source\windows\cef_chromium\CMakeFiles\5a9192e2ae56ed93b9d8e27cc6080af0\apidocs.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="D:\01_work\web_chromum_browser\source\windows\cef_chromium\CMakeFiles\apidocs" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{3FCB1A4C-87BC-39F6-B9AE-75CFE9BCC075}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

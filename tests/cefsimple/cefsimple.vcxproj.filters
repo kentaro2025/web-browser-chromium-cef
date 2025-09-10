@@ -1,0 +1,41 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="D:\01_work\web_chromum_browser\source\windows\cef_chromium\tests\cefsimple\simple_app.cc">
+      <Filter>cefsimple</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\01_work\web_chromum_browser\source\windows\cef_chromium\tests\cefsimple\simple_handler.cc">
+      <Filter>cefsimple</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\01_work\web_chromum_browser\source\windows\cef_chromium\tests\cefsimple\cefsimple_win.cc">
+      <Filter>cefsimple</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\01_work\web_chromum_browser\source\windows\cef_chromium\tests\cefsimple\simple_handler_win.cc">
+      <Filter>cefsimple</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="D:\01_work\web_chromum_browser\source\windows\cef_chromium\tests\cefsimple\simple_app.h">
+      <Filter>cefsimple</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\01_work\web_chromum_browser\source\windows\cef_chromium\tests\cefsimple\simple_handler.h">
+      <Filter>cefsimple</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\01_work\web_chromum_browser\source\windows\cef_chromium\tests\cefsimple\resource.h">
+      <Filter>cefsimple</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="D:\01_work\web_chromum_browser\source\windows\cef_chromium\tests\cefsimple\win\cefsimple.rc">
+      <Filter>cefsimple\win</Filter>
+    </ResourceCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="cefsimple">
+      <UniqueIdentifier>{CEF2213E-E090-3B33-B869-5C605C1EDE39}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="cefsimple\win">
+      <UniqueIdentifier>{183E38B5-4880-3B35-8140-C5A34865AC4A}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

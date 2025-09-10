@@ -1,0 +1,27 @@
+var class_cef_context_menu_params =
+[
+    [ "EditStateFlags", "class_cef_context_menu_params.html#a836aeee929e9fa7b3bc0a8db5c12d368", null ],
+    [ "MediaStateFlags", "class_cef_context_menu_params.html#ad349566e7667e710256933c18be0ca73", null ],
+    [ "MediaType", "class_cef_context_menu_params.html#a868e511e4a97b6ed032a2fe425e33f60", null ],
+    [ "TypeFlags", "class_cef_context_menu_params.html#af473114ae5f24ea2a9f6babba2344683", null ],
+    [ "GetDictionarySuggestions", "class_cef_context_menu_params.html#ad04e5e92f0f6d92b0fee30e56d0c28ca", null ],
+    [ "GetEditStateFlags", "class_cef_context_menu_params.html#a42c35b67c406e81d5c026e530288df35", null ],
+    [ "GetFrameCharset", "class_cef_context_menu_params.html#a47bf9c435ee495b5c7647e27659b0cd3", null ],
+    [ "GetFrameUrl", "class_cef_context_menu_params.html#acd0c66a26ad8303809290fde930da720", null ],
+    [ "GetLinkUrl", "class_cef_context_menu_params.html#a4a38961d3ec0a3bee5055bedf946248e", null ],
+    [ "GetMediaStateFlags", "class_cef_context_menu_params.html#a9256f1acb95ff345131ebd71259f1102", null ],
+    [ "GetMediaType", "class_cef_context_menu_params.html#a96e4f919169358010e45007942e4fa20", null ],
+    [ "GetMisspelledWord", "class_cef_context_menu_params.html#aa3f4c4bb9e3f5a6f329f234fb8678a2e", null ],
+    [ "GetPageUrl", "class_cef_context_menu_params.html#a6a75dc4b6284a57596469b79a4746acf", null ],
+    [ "GetSelectionText", "class_cef_context_menu_params.html#af31a3af1b530b727caa6fbae90962a9c", null ],
+    [ "GetSourceUrl", "class_cef_context_menu_params.html#abdd915bcf150985ae40dc33386ba6cc8", null ],
+    [ "GetTitleText", "class_cef_context_menu_params.html#ab45f26a3805bcf32a451a9a893968ad8", null ],
+    [ "GetTypeFlags", "class_cef_context_menu_params.html#af261d4e64967ac95037cdcea1ff83459", null ],
+    [ "GetUnfilteredLinkUrl", "class_cef_context_menu_params.html#adc600c072379d5b5ba0bc8cb6314d6f4", null ],
+    [ "GetXCoord", "class_cef_context_menu_params.html#a5f4e1e96dda459513df61b7c20df0d3d", null ],
+    [ "GetYCoord", "class_cef_context_menu_params.html#a72f979bbb821b0a8e274bca5e59253a7", null ],
+    [ "HasImageContents", "class_cef_context_menu_params.html#a732ef330d8fde5e67a4a408a1fe97dab", null ],
+    [ "IsCustomMenu", "class_cef_context_menu_params.html#a35c0adb3be6961e5113e1db4b4f5205f", null ],
+    [ "IsEditable", "class_cef_context_menu_params.html#a571a1b8d17f09f2e0132f1c4968dfaa0", null ],
+    [ "IsSpellCheckEnabled", "class_cef_context_menu_params.html#afcd2a28282f0da0af011e4b4ede14a20", null ]
+];

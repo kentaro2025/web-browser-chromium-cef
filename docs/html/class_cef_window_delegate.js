@@ -1,0 +1,26 @@
+var class_cef_window_delegate =
+[
+    [ "AcceptsFirstMouse", "class_cef_window_delegate.html#a51f657ac4093913ef9387b89be69f40d", null ],
+    [ "CanClose", "class_cef_window_delegate.html#a3d092663b87fb01ba4d4eecae5bf77a1", null ],
+    [ "CanMaximize", "class_cef_window_delegate.html#a04d39f57be5d6f60bea47913e9cb63d4", null ],
+    [ "CanMinimize", "class_cef_window_delegate.html#a89bf9324c7c1add12a3202446ade49ed", null ],
+    [ "CanResize", "class_cef_window_delegate.html#a345ca4d737edc1bfa8eb7b506e7bfe46", null ],
+    [ "GetInitialBounds", "class_cef_window_delegate.html#a6e7e9749db8e17a296baccf1da6d71f0", null ],
+    [ "GetInitialShowState", "class_cef_window_delegate.html#ad8c66b0928cd0861172b73be3ca889bd", null ],
+    [ "GetLinuxWindowProperties", "class_cef_window_delegate.html#a144db137acd3d2755c94e2ecf81209cb", null ],
+    [ "GetParentWindow", "class_cef_window_delegate.html#af4185e1dc66f9b64b3ab3c3aff0f4d80", null ],
+    [ "GetTitlebarHeight", "class_cef_window_delegate.html#a4d34a2e00825f9d66b1868a7fa58e100", null ],
+    [ "GetWindowRuntimeStyle", "class_cef_window_delegate.html#aa1d6b575b430610a24f79e9d1a39f1fd", null ],
+    [ "IsFrameless", "class_cef_window_delegate.html#a73c32b4991e156df7e3e158894cff395", null ],
+    [ "IsWindowModalDialog", "class_cef_window_delegate.html#a13fc1508aeef53e889ae265f01036bde", null ],
+    [ "OnAccelerator", "class_cef_window_delegate.html#a8e16f637387bfd6654f384842b19f6b5", null ],
+    [ "OnKeyEvent", "class_cef_window_delegate.html#a4d77a15e4590334ba99407d33c77f1c8", null ],
+    [ "OnThemeColorsChanged", "class_cef_window_delegate.html#af949d17cb3ac3b4ad7d065dbbf2e2793", null ],
+    [ "OnWindowActivationChanged", "class_cef_window_delegate.html#a123cbee193e5440f242da2d1f65dd1a8", null ],
+    [ "OnWindowBoundsChanged", "class_cef_window_delegate.html#a3d83ac4e7d8604c69c85028762c53559", null ],
+    [ "OnWindowClosing", "class_cef_window_delegate.html#abd352a2d17458a3b53827cf90867dbd0", null ],
+    [ "OnWindowCreated", "class_cef_window_delegate.html#aae0bed91cc446373ed942609f96c4ea4", null ],
+    [ "OnWindowDestroyed", "class_cef_window_delegate.html#a91b85f4dbe23f1fc3f5bee38cb79982b", null ],
+    [ "OnWindowFullscreenTransition", "class_cef_window_delegate.html#a33d5478c6960d076b31efa848f2abf28", null ],
+    [ "WithStandardWindowButtons", "class_cef_window_delegate.html#a87f6b096531e51677ba75fb8f39437da", null ]
+];
